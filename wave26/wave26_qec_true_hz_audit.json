@@ -1,0 +1,304 @@
+{
+  "QPU": false,
+  "clay_proof": 0,
+  "z127_champions": [
+    {
+      "name": "Z127_w8_k50_b1_5",
+      "n": 1778,
+      "k": 50,
+      "c4": 0,
+      "w": 8,
+      "sa": [
+        0,
+        340,
+        484,
+        522
+      ],
+      "sb": [
+        0,
+        2,
+        7,
+        8
+      ],
+      "stern_dZ_upper": 316,
+      "stern_dX_upper": 63,
+      "bplsd_Z": {
+        "shots": 80,
+        "p_err": 0.07,
+        "logical_fails": 19,
+        "min_dZ_upper": 257
+      },
+      "bplsd_X": {
+        "shots": 80,
+        "p_err": 0.07,
+        "logical_fails": 17,
+        "min_dZ_upper": 204
+      },
+      "dZ_upper": 257,
+      "dX_upper": 63,
+      "best_d_upper": 63,
+      "kd2_over_n_upper": 111.61
+    },
+    {
+      "name": "Z127_w8_k50_b1_10",
+      "n": 1778,
+      "k": 50,
+      "c4": 0,
+      "w": 8,
+      "sa": [
+        0,
+        316,
+        446,
+        520
+      ],
+      "sb": [
+        0,
+        2,
+        7,
+        8
+      ],
+      "stern_dZ_upper": 316,
+      "stern_dX_upper": 63,
+      "bplsd_Z": {
+        "shots": 80,
+        "p_err": 0.07,
+        "logical_fails": 19,
+        "min_dZ_upper": 185
+      },
+      "bplsd_X": {
+        "shots": 80,
+        "p_err": 0.07,
+        "logical_fails": 16,
+        "min_dZ_upper": 264
+      },
+      "dZ_upper": 185,
+      "dX_upper": 63,
+      "best_d_upper": 63,
+      "kd2_over_n_upper": 111.61
+    },
+    {
+      "name": "Z127_w8_k50_b1_11",
+      "n": 1778,
+      "k": 50,
+      "c4": 0,
+      "w": 8,
+      "sa": [
+        0,
+        268,
+        445,
+        540
+      ],
+      "sb": [
+        0,
+        2,
+        7,
+        8
+      ],
+      "stern_dZ_upper": 63,
+      "stern_dX_upper": 7,
+      "bplsd_Z": {
+        "shots": 80,
+        "p_err": 0.07,
+        "logical_fails": 21,
+        "min_dZ_upper": 201
+      },
+      "bplsd_X": {
+        "shots": 80,
+        "p_err": 0.07,
+        "logical_fails": 29,
+        "min_dZ_upper": 7
+      },
+      "dZ_upper": 63,
+      "dX_upper": 7,
+      "best_d_upper": 7,
+      "kd2_over_n_upper": 1.38
+    },
+    {
+      "name": "Z127_w7_k42_b1_5",
+      "n": 1778,
+      "k": 42,
+      "c4": 0,
+      "w": 7,
+      "sa": [
+        0,
+        340,
+        484,
+        522
+      ],
+      "sb": [
+        0,
+        1,
+        7
+      ],
+      "stern_dZ_upper": 313,
+      "stern_dX_upper": 64,
+      "bplsd_Z": {
+        "shots": 80,
+        "p_err": 0.07,
+        "logical_fails": 6,
+        "min_dZ_upper": 267
+      },
+      "bplsd_X": {
+        "shots": 80,
+        "p_err": 0.07,
+        "logical_fails": 7,
+        "min_dZ_upper": 241
+      },
+      "dZ_upper": 267,
+      "dX_upper": 64,
+      "best_d_upper": 64,
+      "kd2_over_n_upper": 96.76
+    }
+  ],
+  "sl2_f8_champions": [
+    {
+      "name": "SL2F8_singer_k68_A",
+      "n": 1008,
+      "k": 68,
+      "c4": 0,
+      "w": 8,
+      "sa": [
+        0,
+        5,
+        325,
+        415
+      ],
+      "sb": [
+        0,
+        47,
+        487,
+        493
+      ],
+      "stern_dZ_upper": 2,
+      "stern_dX_upper": 2,
+      "bplsd_Z": {
+        "shots": 80,
+        "p_err": 0.08,
+        "logical_fails": 67,
+        "min_dZ_upper": 2
+      },
+      "bplsd_X": {
+        "shots": 80,
+        "p_err": 0.08,
+        "logical_fails": 64,
+        "min_dZ_upper": 2
+      },
+      "dZ_upper": 2,
+      "dX_upper": 2,
+      "best_d_upper": 2,
+      "kd2_over_n_upper": 0.27
+    },
+    {
+      "name": "SL2F8_singer_k66_A",
+      "n": 1008,
+      "k": 66,
+      "c4": 0,
+      "w": 8,
+      "sa": [
+        0,
+        11,
+        142,
+        327
+      ],
+      "sb": [
+        0,
+        350,
+        418,
+        481
+      ],
+      "stern_dZ_upper": 16,
+      "stern_dX_upper": 14,
+      "bplsd_Z": {
+        "shots": 80,
+        "p_err": 0.08,
+        "logical_fails": 66,
+        "min_dZ_upper": 62
+      },
+      "bplsd_X": {
+        "shots": 80,
+        "p_err": 0.08,
+        "logical_fails": 56,
+        "min_dZ_upper": 52
+      },
+      "dZ_upper": 16,
+      "dX_upper": 14,
+      "best_d_upper": 14,
+      "kd2_over_n_upper": 12.83
+    },
+    {
+      "name": "SL2F8_singer_k68_fullgen",
+      "n": 1008,
+      "k": 68,
+      "c4": 0,
+      "w": 8,
+      "sa": [
+        0,
+        281,
+        414,
+        462
+      ],
+      "sb": [
+        0,
+        19,
+        419,
+        428
+      ],
+      "stern_dZ_upper": 2,
+      "stern_dX_upper": 2,
+      "bplsd_Z": {
+        "shots": 80,
+        "p_err": 0.08,
+        "logical_fails": 67,
+        "min_dZ_upper": 2
+      },
+      "bplsd_X": {
+        "shots": 80,
+        "p_err": 0.08,
+        "logical_fails": 62,
+        "min_dZ_upper": 2
+      },
+      "dZ_upper": 2,
+      "dX_upper": 2,
+      "best_d_upper": 2,
+      "kd2_over_n_upper": 0.27
+    },
+    {
+      "name": "SL2F8_wave25_k40_ref",
+      "n": 1008,
+      "k": 40,
+      "c4": 0,
+      "w": 8,
+      "sa": [
+        0,
+        108,
+        188,
+        438
+      ],
+      "sb": [
+        0,
+        211,
+        398,
+        426
+      ],
+      "stern_dZ_upper": 172,
+      "stern_dX_upper": 104,
+      "bplsd_Z": {
+        "shots": 80,
+        "p_err": 0.08,
+        "logical_fails": 64,
+        "min_dZ_upper": 146
+      },
+      "bplsd_X": {
+        "shots": 80,
+        "p_err": 0.08,
+        "logical_fails": 59,
+        "min_dZ_upper": 148
+      },
+      "dZ_upper": 146,
+      "dX_upper": 104,
+      "best_d_upper": 104,
+      "kd2_over_n_upper": 429.21
+    }
+  ],
+  "wall_s": 38.574
+}

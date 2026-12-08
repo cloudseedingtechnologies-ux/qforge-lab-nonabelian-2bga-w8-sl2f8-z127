@@ -1,0 +1,185 @@
+{
+  "QPU": false,
+  "all_passed": true,
+  "checkpoint_binding": {
+    "binding_digest": "ff71605d80390946e8cabf3b0092c09f14dec7eaf534361afd79c44dfd9a6e9a",
+    "input_shas": {
+      "bin_sha256": "3f02956f474f18bcfce6eb04455a69e60fda423488e36e4fc8d759bafb9acab7",
+      "log_sha256": "d3e3960ad388fb4f011a3bbfb46372fba20a7a1fdd3e0561faba5c63649b3c02",
+      "src_cpp_sha256": "c7de0c74f896a76ef745f444892bbfc85a5fd2fe1e7266064881ccef9e962629"
+    },
+    "solver_tag": "ak1_1_part_a_z127_w8_k30_exact_d20",
+    "verifier_sha": "b14e8c175385140f89563038fac754cba516c8016c66f8f6aa3a53668aef0098"
+  },
+  "checks": {
+    "ctrl_A_found_witness": true,
+    "ctrl_B1_found_witness": true,
+    "ctrl_B2_found_witness": true,
+    "exact_dX_ge_20_certified": true,
+    "exact_dZ_ge_20_certified": true
+  },
+  "clay_proof": 0,
+  "code_id": "Z127-762-30-w8",
+  "exact_dX_lower_bound": 20,
+  "exact_dZ_lower_bound": 20,
+  "group_name": "Z_127 |x_19 Z_3",
+  "input_shas": {
+    "bin_sha256": "3f02956f474f18bcfce6eb04455a69e60fda423488e36e4fc8d759bafb9acab7",
+    "log_sha256": "d3e3960ad388fb4f011a3bbfb46372fba20a7a1fdd3e0561faba5c63649b3c02",
+    "src_cpp_sha256": "c7de0c74f896a76ef745f444892bbfc85a5fd2fe1e7266064881ccef9e962629"
+  },
+  "log_file": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round35-2026-12-06/AK1/AK1.1/z127_w8_k30_exact_d20.log",
+  "params": {
+    "D": 9,
+    "SA": [
+      0,
+      2,
+      127,
+      275
+    ],
+    "SB": [
+      0,
+      1,
+      25,
+      60
+    ],
+    "d_B": 43,
+    "k": 30,
+    "n": 762,
+    "w": 8
+  },
+  "positive_controls": {
+    "CTRL_A_Z": {
+      "B2bits": 99,
+      "W_max": 18,
+      "ctrl": 1,
+      "eff": [
+        30,
+        7
+      ],
+      "fallback_K15": 0,
+      "found": "WITNESS_FOUND",
+      "isets22": 17,
+      "kerLA_min": 153,
+      "mode": 1,
+      "split": [
+        4,
+        4
+      ],
+      "survA": 4,
+      "survB1": 0,
+      "survB2": 0,
+      "tA_s": 0.0,
+      "tB1_s": 0.0,
+      "tB2_s": 0.0,
+      "total_s": 0.0,
+      "wt": 8
+    },
+    "CTRL_B1_Z": {
+      "B2bits": 99,
+      "W_max": 18,
+      "ctrl": 1,
+      "eff": [
+        30,
+        7
+      ],
+      "fallback_K15": 0,
+      "found": "WITNESS_FOUND",
+      "isets22": 17,
+      "kerLA_min": 153,
+      "mode": 2,
+      "split": [
+        4,
+        4
+      ],
+      "survA": 0,
+      "survB1": 19299,
+      "survB2": 0,
+      "tA_s": 0.0,
+      "tB1_s": 0.0,
+      "tB2_s": 0.0,
+      "total_s": 0.0,
+      "wt": 8
+    },
+    "CTRL_B2_Z": {
+      "B2bits": 48,
+      "W_max": 18,
+      "ctrl": 1,
+      "eff": [
+        30,
+        7
+      ],
+      "fallback_K15": 0,
+      "found": "WITNESS_FOUND",
+      "isets22": 17,
+      "kerLA_min": 153,
+      "mode": 3,
+      "split": [
+        8,
+        8
+      ],
+      "survA": 0,
+      "survB1": 0,
+      "survB2": 6,
+      "tA_s": 0.0,
+      "tB1_s": 0.0,
+      "tB2_s": 3.95,
+      "total_s": 3.95,
+      "wt": 16
+    }
+  },
+  "sector_X": {
+    "B2bits": 39,
+    "W_max": 19,
+    "ctrl": 0,
+    "eff": [
+      30,
+      7
+    ],
+    "fallback_K15": 0,
+    "found": "NONE_CERTIFIED",
+    "isets22": 17,
+    "kerLA_min": 153,
+    "mode": 0,
+    "split": [
+      -1,
+      -1
+    ],
+    "survA": 9509623,
+    "survB1": 144767519,
+    "survB2": 11338,
+    "tA_s": 12.52,
+    "tB1_s": 0.6,
+    "tB2_s": 355.8,
+    "total_s": 368.92,
+    "wt": -1
+  },
+  "sector_Z": {
+    "B2bits": 39,
+    "W_max": 19,
+    "ctrl": 0,
+    "eff": [
+      30,
+      7
+    ],
+    "fallback_K15": 0,
+    "found": "NONE_CERTIFIED",
+    "isets22": 17,
+    "kerLA_min": 153,
+    "mode": 0,
+    "split": [
+      -1,
+      -1
+    ],
+    "survA": 9401730,
+    "survB1": 144741869,
+    "survB2": 10841,
+    "tA_s": 12.81,
+    "tB1_s": 0.6,
+    "tB2_s": 348.32,
+    "total_s": 361.73,
+    "wt": -1
+  },
+  "uploaded": false,
+  "wall_s": 737.126
+}

@@ -1,0 +1,227 @@
+{
+  "QPU": false,
+  "clay_proof": 0,
+  "sa_dickson_corank_counts": {
+    "28": 8,
+    "36": 8,
+    "42": 8,
+    "44": 8,
+    "50": 8,
+    "52": 8,
+    "56": 8,
+    "60": 0,
+    "63": 0,
+    "64": 8,
+    "71": 8,
+    "72": 8
+  },
+  "sb_dickson_corank_counts": {
+    "28": 8,
+    "52": 8,
+    "64": 8,
+    "71": 8
+  },
+  "disjoint_3plus4_k_hist": {
+    "4": 47,
+    "6": 50,
+    "8": 95,
+    "10": 52,
+    "12": 61,
+    "14": 87,
+    "16": 30,
+    "18": 59,
+    "20": 106,
+    "22": 36,
+    "24": 1,
+    "28": 9,
+    "30": 7
+  },
+  "same_singer246_k_hist": {
+    "4": 25,
+    "8": 14,
+    "10": 22,
+    "14": 13,
+    "16": 21,
+    "20": 11,
+    "22": 4,
+    "26": 3,
+    "28": 1,
+    "32": 7
+  },
+  "probed_disjoint_3plus4": [
+    {
+      "tag": "SL2F8_dickson_3plus4_0",
+      "k": 30,
+      "cor_a": 71,
+      "cor_b": 71,
+      "sa": [
+        0,
+        81,
+        107,
+        261
+      ],
+      "sb": [
+        0,
+        247,
+        307,
+        357
+      ],
+      "single_blk_dA_upper": 154,
+      "single_blk_dB_upper": 96,
+      "stern_dZ_upper": 166,
+      "stern_dX_upper": 144,
+      "bplsd_Z_fails": 48,
+      "bplsd_Z_min_d": 148,
+      "bplsd_X_fails": 52,
+      "bplsd_X_min_d": 146,
+      "best_d_upper": 96,
+      "kd2_over_n_upper": 274.29
+    },
+    {
+      "tag": "SL2F8_dickson_3plus4_1",
+      "k": 28,
+      "cor_a": 71,
+      "cor_b": 71,
+      "sa": [
+        0,
+        81,
+        107,
+        261
+      ],
+      "sb": [
+        0,
+        211,
+        291,
+        302
+      ],
+      "single_blk_dA_upper": 156,
+      "single_blk_dB_upper": 140,
+      "stern_dZ_upper": 172,
+      "stern_dX_upper": 160,
+      "bplsd_Z_fails": 49,
+      "bplsd_Z_min_d": 140,
+      "bplsd_X_fails": 49,
+      "bplsd_X_min_d": 162,
+      "best_d_upper": 140,
+      "kd2_over_n_upper": 544.44
+    },
+    {
+      "tag": "SL2F8_dickson_3plus4_2",
+      "k": 24,
+      "cor_a": 44,
+      "cor_b": 71,
+      "sa": [
+        0,
+        6,
+        108,
+        448
+      ],
+      "sb": [
+        0,
+        247,
+        307,
+        357
+      ],
+      "single_blk_dA_upper": 140,
+      "single_blk_dB_upper": 96,
+      "stern_dZ_upper": 176,
+      "stern_dX_upper": 128,
+      "bplsd_Z_fails": 58,
+      "bplsd_Z_min_d": 148,
+      "bplsd_X_fails": 51,
+      "bplsd_X_min_d": 152,
+      "best_d_upper": 96,
+      "kd2_over_n_upper": 219.43
+    }
+  ],
+  "probed_same_singer246": [
+    {
+      "tag": "SL2F8_dickson_singer246_0",
+      "k": 32,
+      "cor_a": 71,
+      "cor_b": 71,
+      "sa": [
+        0,
+        211,
+        291,
+        302
+      ],
+      "sb": [
+        0,
+        247,
+        307,
+        357
+      ],
+      "family": "singer_246_x_246",
+      "single_blk_dA_upper": 108,
+      "single_blk_dB_upper": 96,
+      "stern_dZ_upper": 166,
+      "stern_dX_upper": 128,
+      "bplsd_Z_fails": 50,
+      "bplsd_Z_min_d": 142,
+      "bplsd_X_fails": 46,
+      "bplsd_X_min_d": 142,
+      "best_d_upper": 96,
+      "kd2_over_n_upper": 292.57
+    },
+    {
+      "tag": "SL2F8_dickson_singer246_1",
+      "k": 28,
+      "cor_a": 71,
+      "cor_b": 71,
+      "sa": [
+        0,
+        247,
+        307,
+        357
+      ],
+      "sb": [
+        0,
+        211,
+        291,
+        302
+      ],
+      "family": "singer_246_x_246",
+      "single_blk_dA_upper": 144,
+      "single_blk_dB_upper": 140,
+      "stern_dZ_upper": 144,
+      "stern_dX_upper": 172,
+      "bplsd_Z_fails": 48,
+      "bplsd_Z_min_d": 160,
+      "bplsd_X_fails": 48,
+      "bplsd_X_min_d": 152,
+      "best_d_upper": 140,
+      "kd2_over_n_upper": 544.44
+    },
+    {
+      "tag": "SL2F8_dickson_singer246_2",
+      "k": 26,
+      "cor_a": 52,
+      "cor_b": 52,
+      "sa": [
+        0,
+        19,
+        99,
+        497
+      ],
+      "sb": [
+        0,
+        171,
+        324,
+        357
+      ],
+      "family": "singer_246_x_246",
+      "single_blk_dA_upper": 84,
+      "single_blk_dB_upper": 84,
+      "stern_dZ_upper": 2,
+      "stern_dX_upper": 2,
+      "bplsd_Z_fails": 54,
+      "bplsd_Z_min_d": 2,
+      "bplsd_X_fails": 65,
+      "bplsd_X_min_d": 2,
+      "best_d_upper": 2,
+      "kd2_over_n_upper": 0.1
+    }
+  ],
+  "wall_s": 34.544
+}
