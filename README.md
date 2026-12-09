@@ -13,6 +13,7 @@ Classical simulation / algebraic MITM / Stim probes only; no quantum hardware us
 | `Z_127 ⋊_19 Z_3` `[[762,30]]` (w=8, D=9) | `d_Z ≥ 20`, `d_X ≥ 20` | **EXACT** zero-DRAT; 3/3 positive controls | `part_a/part_a_z127_w8_k30_exact_d20.json` |
 | `Z_73 ⋊_8 Z_3` `[[438,18]]` | `d_Z ≥ 20`, `d_X ≥ 20` | **EXACT** zero-DRAT | `part_a/part_a_z73_438_exact_d20.json` |
 | `Z_127 ⋊_2 Z_7` `[[1778,50]]` | `d ≤ 63` (best upper), `kd²/n ≤ 111.61` | **upper bound only** | `wave26/wave26_qec_true_hz_audit.json` |
+| `Z_127 ⋊_2 Z_7` `[[1778,56]]` 5×3 cand1, cand3 | `d_Z ≥ 16`, `d_X ≥ 16` (upper bound `≤ 64`) | **EXACT** zero-DRAT; 5/5 positive controls; replayed in the W34 audit | [qforge-lab-c36-z127-exact-d16-and-peel-gate](https://github.com/cloudseedingtechnologies-ux/qforge-lab-c36-z127-exact-d16-and-peel-gate) |
 | `SL(2,F_8)` Dickson `[[1008,30]]` | `d ≤ 96`, `kd²/n ≤ 274.29`; Stim probe 0/200 fails @ p=0.006 | **upper bound only** (Stim is not exact distance) | `wave28/wave28_sl2f8_d9_and_tight_dist.json` |
 
 ## How to verify
@@ -38,6 +39,7 @@ python3 wave27/verify_wave27_sl2f8_dickson_champions.py
 
 ## Related repos
 
+- [qforge-lab-c36-z127-exact-d16-and-peel-gate](https://github.com/cloudseedingtechnologies-ux/qforge-lab-c36-z127-exact-d16-and-peel-gate) — EXACT d ≥ 16 on `[[1778,56,≤64]]`, SL(2,F5)×Z7 finding, pre-silicon peel gate
 - [qforge-lab-c35-grand-closure-coset-lse-700k](https://github.com/cloudseedingtechnologies-ux/qforge-lab-c35-grand-closure-coset-lse-700k) — sealed AK1.1 Part B / C35 Coset-LSE closure
 
 Other public `qforge-lab-*` packages in this org:
