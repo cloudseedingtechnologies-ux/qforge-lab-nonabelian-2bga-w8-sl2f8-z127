@@ -32,11 +32,13 @@ python3 wave27/verify_wave27_sl2f8_dickson_champions.py
 
 ## Scope and limits
 
-- AK1.1 Part B 50k GPU Coset-LSE receipts are **not** in this repo (held until sealed).
-- Do not cite decoder “1.60×” figures without that Part B receipt.
+- AK1.1 Part B (700k-shot Coset-LSE) is sealed in [qforge-lab-c35-grand-closure-coset-lse-700k](https://github.com/cloudseedingtechnologies-ux/qforge-lab-c35-grand-closure-coset-lse-700k) (C35 closure).
+- Cite decoder LER ratios only from that sealed Part B receipt (overall `20/700k` vs `41/700k`, Fisher `p = 0.00985`); do not invent ratios here.
 - Keep `EXACT` and `≤` labels strict.
 
 ## Related repos
+
+- [qforge-lab-c35-grand-closure-coset-lse-700k](https://github.com/cloudseedingtechnologies-ux/qforge-lab-c35-grand-closure-coset-lse-700k) — sealed AK1.1 Part B / C35 Coset-LSE closure
 
 Other public `qforge-lab-*` packages in this org:
 
